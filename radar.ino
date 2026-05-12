@@ -1,8 +1,8 @@
 #include <ESP8266WiFi.h>
 #include <ESP8266WebServer.h>
 
-const char* ssid = "getingbo";
-const char* password = "bykt1f8c";
+const char* ssid = "wifi"; chnage this your wifi
+const char* password = "passw";  chnage this your passw
 
 ESP8266WebServer server(80);
 
